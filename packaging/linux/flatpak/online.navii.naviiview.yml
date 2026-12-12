@@ -33,7 +33,7 @@ modules:
     sources:
       - type: file
         url: https://github.com/takakix2/naviiview/releases/download/v1.1.21/NaviiView_1.1.21_amd64.deb
-        sha256: a4846e19ed40f504966d1abdd6abdaf0a89e1d6ca502c3abfbc40be587adbdf5
+        sha256: 924e9605885f45078e9cc490fc3ed06e79e0d627d9b591c90bea40c4ccd83f47
         only-arches: [x86_64]
         dest-filename: naviiview.deb
       - type: file
