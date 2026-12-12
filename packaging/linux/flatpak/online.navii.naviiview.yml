@@ -32,8 +32,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/takakix2/naviiview/releases/download/v1.1.18/NaviiView_1.1.18_amd64.deb
-        sha256: 7a735e2836bce7ccd788390d7c5d3ad03484a1f20e468cc7a60e9d18ca9e90b4
+        url: https://github.com/takakix2/naviiview/releases/download/v1.1.21/NaviiView_1.1.21_amd64.deb
+        sha256: a4846e19ed40f504966d1abdd6abdaf0a89e1d6ca502c3abfbc40be587adbdf5
         only-arches: [x86_64]
         dest-filename: naviiview.deb
       - type: file
