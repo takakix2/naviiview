@@ -81,6 +81,12 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.1.21" date="2026-12-13">
+      <url>https://github.com/takakix2/naviiview/releases/tag/v1.1.21</url>
+      <description>
+        <p>The reading background is now gray, which reduces the flicker when turning pages; you can switch it to black or white in Settings. You can now clear all of your history from the Recent screen. The icons in the Book Locations list are larger and easier to see.</p>
+      </description>
+    </release>
     <release version="1.1.18" date="2026-11-28">
       <url>https://github.com/takakix2/naviiview/releases/tag/v1.1.18</url>
       <description>
