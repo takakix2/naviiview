@@ -1,7 +1,7 @@
 pkgbase = naviiview-bin
 	pkgdesc = Comic viewer for your scans: PDF, zip, rar, 7z, epub and image folders, two pages at a time, straight from your NAS or S3
-	pkgver = 1.1.21
-	pkgrel = 2
+	pkgver = 1.1.26
+	pkgrel = 1
 	url = https://naviiview.navii.online/
 	arch = x86_64
 	license = LicenseRef-Freeware
@@ -10,10 +10,10 @@ pkgbase = naviiview-bin
 	provides = naviiview
 	conflicts = naviiview
 	options = !strip
-	source = https://github.com/takakix2/naviiview/releases/download/v1.1.21/NaviiView_1.1.21_amd64.deb
-	source = LICENSE-1.1.21::https://raw.githubusercontent.com/takakix2/naviiview/main/LICENSE
+	source = https://github.com/takakix2/naviiview/releases/download/v1.1.26/NaviiView_1.1.26_amd64.deb
+	source = LICENSE-1.1.26::https://raw.githubusercontent.com/takakix2/naviiview/main/LICENSE
 	source = online.navii.naviiview.metainfo.xml::https://raw.githubusercontent.com/takakix2/naviiview/main/packaging/linux/online.navii.naviiview.metainfo.xml
-	sha256sums = 924e9605885f45078e9cc490fc3ed06e79e0d627d9b591c90bea40c4ccd83f47
+	sha256sums = 100afaca35ce743f88e99784cd76c01c78c10bfa595af430d3c15019dff9e81d
 	sha256sums = 12b7ef1808450a160cbeb87699b2f7de93a0cbbe92a59d826a505c1959511796
 	sha256sums = SKIP
 
