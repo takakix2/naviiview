@@ -81,6 +81,12 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.1.26" date="2026-12-30">
+      <url>https://github.com/takakix2/naviiview/releases/tag/v1.1.26</url>
+      <description>
+        <p>Black-and-white pages and books saved as WebP load faster. Photos taken on a phone or camera are shown the right way up. The title changes right away when you move to the next or previous volume, and long titles can scroll in the toolbar (Title scrolling in Settings). The AppImage window has its minimize and maximize buttons again.</p>
+      </description>
+    </release>
     <release version="1.1.21" date="2026-12-13">
       <url>https://github.com/takakix2/naviiview/releases/tag/v1.1.21</url>
       <description>
